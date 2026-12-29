@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: baki-r8-online
+    runtime: node
+    buildCommand: |
+      unzip -o Baki_Code.zip
+      unzip -o Baki_Map.zip
+      unzip -o Baki_R8.zip
+      unzip -o Baki_Supra.zip
+      cd Baki_1_1 && npm install
+    startCommand: cd Baki_1_1 && npm start
+    plan: free
